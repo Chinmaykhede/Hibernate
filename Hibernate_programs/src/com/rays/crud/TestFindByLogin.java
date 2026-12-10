@@ -22,8 +22,6 @@ public class TestFindByLogin {
 
 		criteria.add(Restrictions.eq("login", "rahul@gmail.com"));  // and login = 'ram@gmail.com'
 
-		criteria.add(Restrictions.eq("password", "pass12346789")); 
-		
 		List<UserDTO> list = criteria.list();
 
 		UserDTO dto = null;
@@ -34,8 +32,6 @@ public class TestFindByLogin {
 			
 			dto = list.get(0);
 			
-			System.out.println("User Authenticated Successfully ! Welcome " + dto.getFirstName());
-			
 			System.out.println(dto.getId());
 			System.out.println(dto.getFirstName());
 			System.out.println(dto.getLastName());
@@ -43,7 +39,7 @@ public class TestFindByLogin {
 			System.out.println(dto.getLogin());
 			
 		} else {
-			System.out.println("Invalid Login ID or Password");
+			System.out.println("Somthing  went worng");
 		}
 	}
 
